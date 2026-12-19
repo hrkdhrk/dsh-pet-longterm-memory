@@ -1,0 +1,15 @@
+# 桌宠长期记忆：有上限、写满删最早。
+- insert:
+    - id: pet-longterm-memory
+      name: '@local/pet-longterm-memory'
+      config:
+        limit: 50
+        dialogLimit: 200
+        host: 127.0.0.1
+        port: 7357
+        token: ''
+        dataFile: ''
+        captureDialogs: true
+        maxTextChars: 2000
+        recallLimit: 5
+        promptSection: true

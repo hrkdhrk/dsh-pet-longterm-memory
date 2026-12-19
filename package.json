@@ -1,0 +1,42 @@
+{
+  "name": "@local/pet-longterm-memory",
+  "version": "1.1.0",
+  "description": "给 dsh-pet 桌宠外挂一份有上限、写满按 FIFO 淘汰的长期记忆，并暴露 PowerContext 兼容的本地 HTTP 服务与 pet_memory_* 工具。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "cordis.patch.yml",
+    "dsh-pet-0.4.14/**",
+    "dsh-pet-compat-cli.js",
+    "dsh-pet-compat.js",
+    "icon.svg",
+    "index.js",
+    "locale/**/*.json",
+    "page.js",
+    "使用说明.md",
+    "开发记录.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-pet",
+    "memory",
+    "powercontext"
+  ],
+  "private": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

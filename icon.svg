@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <!-- 桌宠的圆脑袋 -->
+  <circle cx="18" cy="15" r="9.5" stroke="#7C5CFF" stroke-width="2.4"/>
+  <!-- 两只小耳朵，暗示桌宠 -->
+  <path d="M11.5 7.6 13.9 11" stroke="#7C5CFF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M24.5 7.6 22.1 11" stroke="#7C5CFF" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- 眼睛 -->
+  <circle cx="14.6" cy="14.6" r="1.5" fill="#7C5CFF"/>
+  <circle cx="21.4" cy="14.6" r="1.5" fill="#7C5CFF"/>
+  <!-- 备忘录的下沿：三层记忆卡片，最上面一层带缺口，表示最老的一条会被挤掉 -->
+  <path d="M10.5 24h15" stroke="#7C5CFF" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M12.5 28.2h11" stroke="#7C5CFF" stroke-width="2.4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M14.8 32h6.4" stroke="#7C5CFF" stroke-width="2.4" stroke-linecap="round" opacity="0.28"/>
+</svg>
