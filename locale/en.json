@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pet Long-Term Memory",
+    "description": "Gives the desktop pet a capped long-term memory: add a fact, hit the cap, and the oldest entry is dropped first. Exposes a PowerContext-compatible local endpoint plus pet_memory_* tools."
+  }
+}
